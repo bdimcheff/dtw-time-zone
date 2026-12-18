@@ -121,6 +121,13 @@ look like nothing happening.
 - **A conflicting PR gets zero CI runs**, not a failure, because `pull_request`
   workflows run against a merge commit GitHub cannot create. Rebase on `main`.
 
+## Dependencies
+
+`overrides.zod` in `package.json` forces zod 4 under `@atproto/*`, which still
+declares `^3.23.8`; no 3.x release fixes GHSA-mrhx-c7xc-m3w5. No test exercises
+the client, so after bumping `@atproto/api` run `collect` before merging. Drop the
+override once `@atproto/*` declares a patched zod itself.
+
 ## Matching
 
 `src/lib/match.ts` decides what enters a permanent archive, so changes there deserve
