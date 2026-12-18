@@ -1,5 +1,15 @@
 [
   {
+    "uri": "at://did:plc:2zwqewi6t7coiohtmpfzz2wd/app.bsky.feed.post/3n3djnnmitc2d",
+    "cid": "bafyreicewodutey4cr7m6po7edflrcmpef7drpvj65nfb5entptwgwmqcu",
+    "authorDid": "did:plc:2zwqewi6t7coiohtmpfzz2wd",
+    "authorHandle": "dimcheff.wtf",
+    "text": "Jackson Hole, Wyoming is in the Mountain Time Zone",
+    "createdAt": "2026-11-28T01:14:49.991Z",
+    "indexedAt": "2026-11-28T01:14:50.259Z",
+    "firstSeenAt": "2026-11-28T01:16:21.473Z"
+  },
+  {
     "uri": "at://did:plc:b4qn7b3sejibh4i3hbqocbi2/app.bsky.feed.post/3n2akpk57ik2t",
     "cid": "bafyreignwozw4t2tv772wft5honehi3xo5moiu4eugbnxlgjhqvo4rdaki",
     "authorDid": "did:plc:b4qn7b3sejibh4i3hbqocbi2",
@@ -8,6 +18,26 @@
     "createdAt": "2026-11-14T03:30:36.354Z",
     "indexedAt": "2026-11-14T03:30:36.765Z",
     "firstSeenAt": "2026-11-14T03:41:34.977Z"
+  },
+  {
+    "uri": "at://did:plc:2zwqewi6t7coiohtmpfzz2wd/app.bsky.feed.post/3mzwaorwifk27",
+    "cid": "bafyreifzqrjr3466rbgyhzdlvphmkfawnjzjkj5cckssjgcnm5n4kzz5zm",
+    "authorDid": "did:plc:2zwqewi6t7coiohtmpfzz2wd",
+    "authorHandle": "dimcheff.wtf",
+    "text": "Jackson Hole, Wyoming is in the Mountain Time Zone",
+    "createdAt": "2026-11-10T01:04:36.163Z",
+    "indexedAt": "2026-11-10T01:04:36.366Z",
+    "firstSeenAt": "2026-11-10T01:14:55.986Z"
+  },
+  {
+    "uri": "at://did:plc:2zwqewi6t7coiohtmpfzz2wd/app.bsky.feed.post/3mzqx7nlhvk2i",
+    "cid": "bafyreiguvkcxst6kio23be3zuyoex2bgxuottkkgjsdykuedxigqopolly",
+    "authorDid": "did:plc:2zwqewi6t7coiohtmpfzz2wd",
+    "authorHandle": "dimcheff.wtf",
+    "text": "Salt Lake City, Utah is in the Mountain Time Zone",
+    "createdAt": "2026-11-07T22:31:45.926Z",
+    "indexedAt": "2026-11-07T22:31:47.178Z",
+    "firstSeenAt": "2026-11-07T22:41:17.346Z"
   },
   {
     "uri": "at://did:plc:2acpw7jpr6fjyi7ipobrriea/app.bsky.feed.post/3mz77si6jkc2v",
