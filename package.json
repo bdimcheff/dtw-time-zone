@@ -23,9 +23,12 @@
     "typescript": "^5.7.2"
   },
   "dependencies": {
-    "@atproto/api": "^0.13.35"
+    "@atproto/api": "^0.34.2"
   },
   "workspaces": [
     "functions"
-  ]
+  ],
+  "overrides": {
+    "zod": "^4.6.6"
+  }
 }
