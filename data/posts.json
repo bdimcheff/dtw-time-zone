@@ -1,5 +1,15 @@
 [
   {
+    "uri": "at://did:plc:jiel75mz72vai3ncx6jmg3s2/app.bsky.feed.post/3n4yp7umv422x",
+    "cid": "bafyreienrwseyzsfv7xuwlxsqhujgrfx475lhsv4h5vcebgdt5xiszqufa",
+    "authorDid": "did:plc:jiel75mz72vai3ncx6jmg3s2",
+    "authorHandle": "davidbraley.bsky.social",
+    "text": "Detroit Michigan is in the Eastern Time Zone.",
+    "createdAt": "2026-12-19T04:45:36.159Z",
+    "indexedAt": "2026-12-19T04:45:35.654Z",
+    "firstSeenAt": "2026-12-19T05:12:47.895Z"
+  },
+  {
     "uri": "at://did:plc:2zwqewi6t7coiohtmpfzz2wd/app.bsky.feed.post/3n3djnnmitc2d",
     "cid": "bafyreicewodutey4cr7m6po7edflrcmpef7drpvj65nfb5entptwgwmqcu",
     "authorDid": "did:plc:2zwqewi6t7coiohtmpfzz2wd",
