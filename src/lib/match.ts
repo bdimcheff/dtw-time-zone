@@ -94,7 +94,8 @@ const SHAPE = new RegExp(
   `(${WORD}(?:\\s+${TOKEN}){0,2}(?:,\\s*${WORD}(?:\\s+${TOKEN}){0,1})?)` +
   // "is in the <Zone> Time Zone", where <Zone> is one to three words. Three
   // covers "Hawaii-Aleutian Standard" and "Greenwich Mean".
-  String.raw`,?\s+is in the\s+((?:[\w-]+\s+){0,2}[\w-]+)\s+time\s*zone\b`,
+  // The en dash is there because that zone is often typed "Hawaii–Aleutian".
+  String.raw`,?\s+is in the\s+((?:[\w–-]+\s+){0,2}[\w–-]+)\s+time\s*zone\b`,
   "gi",
 );
 
