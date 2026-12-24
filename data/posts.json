@@ -1,5 +1,15 @@
 [
   {
+    "uri": "at://did:plc:2zwqewi6t7coiohtmpfzz2wd/app.bsky.feed.post/3n5gvmvhtos27",
+    "cid": "bafyreie4oga5tsqfzk33ivswnzl2ppexvta2iume7oly6jcgoupxrgnpfm",
+    "authorDid": "did:plc:2zwqewi6t7coiohtmpfzz2wd",
+    "authorHandle": "dimcheff.wtf",
+    "text": "Detroit, Michigan is in the Eastern Time Zone",
+    "createdAt": "2026-12-24T20:17:32.044Z",
+    "indexedAt": "2026-12-24T20:17:32.519Z",
+    "firstSeenAt": "2026-12-24T20:41:21.422Z"
+  },
+  {
     "uri": "at://did:plc:o3f7agaa2soz5x6k2w43ipmr/app.bsky.feed.post/3n5gnrfpekk2m",
     "cid": "bafyreiafhfeuqndatftrupuds6v4lcw4fdfie5s2ucmd23oe4ckw6kkbxa",
     "authorDid": "did:plc:o3f7agaa2soz5x6k2w43ipmr",
