@@ -202,6 +202,8 @@ describe("the announcement construction in another time zone", () => {
     variant("Omaha, Nebraska is in the Central Time Zone");
     variant("London, England is in the Greenwich Mean Time Zone");
     variant("Honolulu, Hawaii is in the Hawaii-Aleutian Time Zone");
+    // A real post: the same zone, typed with an en dash.
+    variant("Honolulu, Hawaii is in the Hawaii\u2013Aleutian Time Zone");
   });
 
   test("the place may be a bare city, abbreviated, or carry a particle", () => {
