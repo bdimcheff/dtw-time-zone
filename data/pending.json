@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "uri": "at://did:plc:7xtxcwfuhsfx3e2xf6qbbuh3/app.bsky.feed.post/3n5hbbce4ec2e",
+    "cid": "bafyreihvzb7tbmwlybspvbuvb46vk4isx33yqmok7vilcs7ri7vjxrssce",
+    "authorDid": "did:plc:7xtxcwfuhsfx3e2xf6qbbuh3",
+    "authorHandle": "caread.bsky.social",
+    "text": "Detroit is in the eastern time zone.",
+    "createdAt": "2026-12-24T23:45:47.805Z",
+    "indexedAt": "2026-12-24T23:45:48.115Z",
+    "firstSeenAt": "2026-12-25T00:32:38.316Z",
+    "matchedQuery": "\"is in the Eastern Time Zone\""
+  }
+]
