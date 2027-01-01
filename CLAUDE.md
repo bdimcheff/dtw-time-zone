@@ -131,12 +131,15 @@ the UP) that read almost identically to the joke.
 - **variant** → review queue, requires a human decision.
 - **ignore** → dropped, not stored.
 
-Two independent routes reach **variant**, and only the first is about Detroit:
+Three independent routes reach **variant**, and only the last is not about Detroit:
 
 1. The eastern frame plus a **local term**. Local terms match on **word
    boundaries**, not substrings: `mi` appears inside "admit", "midwest" and
    "miles", all of which occur in sincere posts.
-2. The **announcement construction in any time zone** — "Jackson Hole, Wyoming
+2. The **canonical phrase split in two** — "Detroit, Michigan is in 2027! Happy
+   New Year to the Eastern Time Zone!" No search query reaches these, so they
+   are added by hand; the rule exists so the archive tests accept them.
+3. The **announcement construction in any time zone** — "Jackson Hole, Wyoming
    is in the Mountain Time Zone" (#4). This one reads *raw* text, not
    `normalize()` output, because `normalize` collapses the punctuation the rule
    depends on.

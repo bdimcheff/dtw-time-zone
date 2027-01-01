@@ -26,6 +26,13 @@ const EXACT = /\bdetroit (?:michigan|mich|mi) is in the eastern time zone\b/;
 const FRAME = "is in the eastern time zone";
 
 /**
+ * The announcement taken apart: it opens as the canonical phrase does and gets
+ * to the zone later. "Detroit, Michigan is in 2027! Happy New Year to the
+ * Eastern Time Zone!" Never exact -- what sits in the gap is anyone's guess.
+ */
+const SPLIT = /\bdetroit (?:michigan|mich|mi) is in\b.*\beastern time zone\b/;
+
+/**
  * Terms that make a loose match plausibly about DTW rather than sincere
  * geography. Without this gate, real posts like "most of Indiana is in the
  * eastern time zone" would flood the review queue.
@@ -159,14 +166,15 @@ export type Classification = "exact" | "variant" | "ignore";
 
 /**
  * Exact matches are ~100% precise and enter the feed automatically. Anything
- * carrying the frame plus a local term, or the announcement construction in
- * some other time zone, is a candidate riff and goes to the review queue.
+ * carrying the frame plus a local term, the canonical phrase split in two, or
+ * the announcement construction in some other time zone, is a candidate riff and goes to the review queue.
  * Everything else is dropped, not stored.
  */
 export function classify(text: string): Classification {
   const n = normalize(text);
   if (EXACT.test(n)) return "exact";
   if (n.includes(FRAME) && LOCAL.test(n)) return "variant";
+  if (SPLIT.test(n)) return "variant";
   // Raw text, deliberately: see SHAPE.
   if (announcesAPlace(text)) return "variant";
   return "ignore";
