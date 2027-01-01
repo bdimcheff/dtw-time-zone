@@ -251,3 +251,18 @@ describe("the announcement construction in another time zone", () => {
     variant("london england is in the greenwich mean time zone");
   });
 });
+
+describe("the canonical phrase split in two", () => {
+  test("is a variant, never exact", () => {
+    // A real post.
+    assert.equal(
+      classify("Detroit, Michigan is in 2027!\n\nHappy New Year to the Eastern Time Zone!"),
+      "variant",
+    );
+  });
+
+  test("needs both halves, in order", () => {
+    assert.equal(classify("Detroit, Michigan is in 2027!"), "ignore");
+    assert.equal(classify("Happy New Year to the Eastern Time Zone! Detroit, Michigan is in 2027!"), "ignore");
+  });
+});
